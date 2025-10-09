@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+    <nav>
+        <p>68070078</p>
+        <h2>ITF Website</h2>
+        <p>Week 14</p>
+    </nav>
+<body>
+    <div class="container">
+        <img src="Cry.png" width="96" alt="Cool" />
+        <high>
+            <h2 id="my-title">ITF Simple Bank</h2>
+            <p2> Welcome to my frist HTML + CSS + JS website!</h3>
+        </high>
+    </div>
+    <hr>
+    <form>
+        <textarea id="log" rows="4" readonly>
+            1, Current account balance: 0, Current cash balance: 0
+        </textarea>
+    </form>
+    <section class="content">
+    <div class="account">
+        <h2>Account Overview</h2>
+        <h3>Account Information</h3>
+        <div class="info">
+            <img src="Wanderer_Item.webp" width="64" alt="Item"/>
+            <high>
+                <p>Name: Napat Yoocharoen</p>
+                <p>Type: Savings Account</p>
+            </high>
+        </div>
+        <h3>Balance Information</h3>
+        <div class="balance">
+          <img src="wan.2.png" width="64" alt="Item"/>
+            <high>
+                <label>Current account balance:
+                    <input type="number" id="accountBalance" value="0">
+                </label><br>
+                <label>Current cash balance:
+                    <input type="number" id="cashBalance" value="0">
+                </label><br>
+                <button id="changeBtn">Change</button>
+            </high>
+        </div>
+        <h3>Bank Operation</h3>
+        <div class="operation">
+            <img src="wan.3.png" width="64" alt="Item"/>
+          <select id="operationType">
+            <option value="deposit">Deposit</option>
+            <option value="withdraw">Withdraw</option>
+          </select>
+          <input type="number" id="amount" value="1" min="1">
+          <button id="proceedBtn">Proceed</button>
+        </div>
+      </div>
+    </div>
+    <div class="tools">
+        <h2>Financial Tools</h2>
+        <h3>Currency Converter</h3>
+        <div class="converter">
+          <img src="wan.4.png" width="64" alt="Item"/>
+          <label>Input balance:
+            <input type="number" id="inputBalance" value="0">
+          </label><br>
+          <label>Output balance:
+            <input type="number" id="outputBalance" value="0" readonly>
+          </label><br>
+          <label>Input currency:
+            <select id="currency">
+              <option value="USD">USD</option>
+              <option value="THB">THB</option>
+            </select>
+          </label>
+          <button id="convertBtn">Convert</button>
+        </div>
+      </div>
+    <script src="script.js"></script>
+    </section>
+</body>
+</html>
